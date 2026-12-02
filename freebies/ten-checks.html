@@ -1,0 +1,225 @@
+<title>The 10 Checks Before You Post</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: one narrow phone-first column; sand hero band, white gate card, content cards, amber CTA. Single deliberate light brand look. */
+:root{
+  --bg:#FBF8F4; --sand:#F1E4D6; --card:#FFFFFF; --ink:#1F1A16; --muted:#6E6258;
+  --amber:#C2410C; --amber-soft:#FBE9DF; --line:#E8DDD1; --cut:#9A8F86;
+  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;margin:0}
+.wrap{max-width:620px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.preview-bar{background:#1F1A16;color:#F4EDE6;font-size:13px}
+.preview-bar .wrap{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding-block:10px}
+.toggle{display:flex;gap:4px;background:#3A322C;border-radius:999px;padding:3px}
+.toggle button{font:600 12px var(--body);border:0;border-radius:999px;padding:6px 12px;background:transparent;color:#D9CEC4;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:#F4EDE6;color:#1F1A16}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.mark{width:30px;height:30px;background:#111;color:#fff;border-radius:7px;display:grid;place-items:center;font:800 17px var(--display)}
+.dot{color:var(--amber)}
+.tag{font:600 12px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--amber);background:var(--amber-soft);padding:5px 10px;border-radius:999px}
+.hero{background:var(--sand)}
+.hero .wrap{padding-block:36px 40px;display:grid;gap:14px}
+.eyebrow{font:600 13px var(--body);text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+h1{font:800 clamp(34px,8vw,48px)/1.05 var(--display);letter-spacing:-.025em;margin:0;text-wrap:balance}
+.sub{font-size:18px;color:#4A403A;margin:0;max-width:34ch}
+.peek{display:grid;gap:8px;margin-top:8px}
+.row{display:grid;grid-template-columns:1fr;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.row .c{color:var(--cut);text-decoration:line-through;text-decoration-color:#C9B9AB;font-size:15px}
+.row .s{font-weight:500}
+.row .s b{color:var(--amber);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:2px}
+
+.gate{margin-top:-18px}
+.gate .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 14px 30px -18px rgba(80,50,20,.35);display:grid;gap:14px}
+.gate h2{font:700 22px/1.2 var(--display);margin:0;letter-spacing:-.01em}
+.gate p{margin:0;color:var(--muted);font-size:15px}
+form{display:grid;gap:10px}
+label{font:600 13px var(--body);color:#4A403A}
+input{width:100%;font:16px var(--body);padding:13px 14px;border:1px solid #D9CCBE;border-radius:12px;background:#FFFDFB;color:var(--ink)}
+input:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:transparent}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;font:700 16px var(--display);background:var(--amber);color:#fff;border:0;border-radius:14px;padding:15px 20px;cursor:pointer;text-decoration:none}
+.btn:focus-visible{outline:3px solid #1F1A16;outline-offset:2px}
+.fine{font-size:12.5px;color:var(--muted)}
+.unlocked-note{display:flex;gap:10px;align-items:center;background:#EAF4EC;color:#21573A;border-radius:12px;padding:12px 14px;font-weight:500;font-size:15px}
+main{display:grid;gap:34px;padding-block:34px 10px}
+section h3{font:700 22px/1.2 var(--display);margin:0 0 4px;letter-spacing:-.01em}
+section .lead{margin:0 0 14px;color:var(--muted);font-size:15px}
+.list{display:grid;gap:8px}
+.test{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.test ol{margin:8px 0 10px;padding-left:20px;display:grid;gap:6px}
+.cta{background:var(--amber);color:#fff;border-radius:22px;padding:26px 22px;display:grid;gap:12px}
+.cta h3{color:#fff;font-size:25px}
+.cta p{margin:0;color:#FFE6D8}
+.cta .btn{background:#fff;color:var(--amber);justify-self:start}
+.peek .row .c,.list[data-label] .c{text-decoration:none;color:var(--ink);font-weight:600;font-family:var(--display)}
+.steps{margin:0;padding-left:22px;display:grid;gap:10px}.steps b{font-family:var(--display)}.ex{margin:0;background:var(--card);border-left:4px solid var(--amber);border-radius:12px;padding:16px 20px;display:grid;gap:10px}.ex p{margin:0}
+.quiz{display:flex;gap:14px;align-items:center;border:1.5px dashed #D4C2B0;border-radius:18px;padding:16px 18px}
+.quiz .q{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sand);display:grid;place-items:center;font:800 20px var(--display);color:var(--amber)}
+.quiz div{min-width:0}
+.quiz strong{display:block;font-family:var(--display)}
+.quiz span{font-size:14px;color:var(--muted)}
+footer .wrap{padding-block:28px 36px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+.locked main{display:none}
+.unlocked .gate form, .unlocked .gate .pre{display:none}
+.locked .unlocked-note{display:none}
+@media (min-width:560px){.row{grid-template-columns:1fr 1.25fr;align-items:center;gap:16px}}
+@media (prefers-reduced-motion:no-preference){main{animation:rise .5s ease both}@keyframes rise{from{transform:translateY(10px);opacity:.6}to{transform:none;opacity:1}}}
+
+.timer{display:grid;gap:12px}
+textarea{width:100%;min-height:96px;font:16px/1.5 var(--body);padding:13px 14px;border:1px solid #D9CCBE;border-radius:12px;background:#FFFDFB;color:var(--ink);resize:vertical}
+textarea:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:transparent}
+.flash{display:none;background:var(--card);border:2px solid var(--amber);border-radius:16px;padding:18px 20px;font:600 19px/1.45 var(--display);position:relative}
+.flash.on{display:block}
+.count{position:absolute;top:-14px;right:14px;background:var(--amber);color:#fff;font:800 15px var(--display);border-radius:999px;padding:4px 12px}
+.qs{display:none;gap:14px}.qs.on{display:grid}
+.q3{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:10px}
+.q3 strong{font-family:var(--display);font-size:17px}
+.ans{display:flex;gap:8px;flex-wrap:wrap}
+.ans button{font:600 15px var(--body);min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid #D9CCBE;background:#FFFDFB;color:var(--ink);cursor:pointer}
+.ans button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.result{display:none;background:var(--sand);border-radius:18px;padding:20px 22px;gap:10px}.result.on{display:grid}
+.result .big{font:800 34px var(--display);color:var(--amber)}
+.fix{background:var(--card);border-left:4px solid var(--amber);border-radius:12px;padding:12px 16px;font-size:15px}
+.fix b{font-family:var(--display)}
+.ghost{background:transparent;color:var(--amber);border:1.5px solid var(--amber)}
+
+.chk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:start;cursor:pointer}
+.chk input{width:24px;height:24px;margin-top:2px;accent-color:var(--amber);grid-row:span 2}
+.chk b{font-family:var(--display);font-size:16.5px}
+.chk span{font-size:14.5px;color:var(--muted)}
+.chks{display:grid;gap:10px}
+.meter{position:sticky;bottom:12px;background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 15px var(--body);z-index:3}
+.meter strong{font:800 22px var(--display);color:#FDBA74}
+.vs{display:grid;grid-template-columns:minmax(0,.92fr) auto minmax(0,1.18fr);gap:12px;align-items:start;margin-top:26px;padding-inline:4px 14px}
+.vsb{align-self:center;background:var(--ink);color:#fff;font:800 15px var(--display);border-radius:999px;width:44px;height:44px;display:grid;place-items:center;transform:rotate(-8deg)}
+.ig{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 24px rgba(60,40,20,.10);position:relative}
+.ig.win{border:2px solid var(--amber);transform:rotate(1.2deg)}.ig.lose{transform:rotate(-1.2deg)}
+.ig .lab{font:800 10.5px var(--body);letter-spacing:.05em;text-transform:uppercase;padding:8px 12px;background:var(--sand);color:var(--muted);border-radius:16px 16px 0 0}
+.ig.win .lab{background:var(--amber);color:#fff}
+.ig .hd{display:flex;gap:8px;align-items:center;padding:9px 12px 4px}.ig .av{width:24px;height:24px;border-radius:50%;background:#E7D3BF;flex:none}
+.ig .hd b{font:700 12px var(--body)}
+.ig .bd{padding:4px 12px 14px;display:grid;gap:7px;font-size:12.5px;line-height:1.5}
+.ig .bd p{margin:0;font-size:11px;line-height:1.45}
+.stk{position:absolute;top:-14px;right:-6px;z-index:2;background:#FDBA74;color:var(--ink);font:800 13px var(--display);border-radius:999px;padding:6px 10px;transform:rotate(8deg);box-shadow:0 4px 10px rgba(0,0,0,.12)}
+.edit s{color:var(--muted)}.edit b{color:var(--amber)}.edtag{display:inline-block;background:var(--ink);color:#fff;font:700 10px var(--body);border-radius:999px;padding:1px 6px;margin-left:3px;vertical-align:1px}
+.tag2{display:inline-block;background:var(--amber);color:#fff;font:700 10px var(--body);border-radius:999px;padding:0 6px;margin-left:3px;vertical-align:1px}
+.locked .tag2{display:none}
+.why{display:grid;gap:10px}.why div{background:var(--card);border-left:4px solid var(--amber);border-radius:12px;padding:12px 14px;font-size:15px}.why b{font-family:var(--display)}
+.vs{padding-top:8px}
+@media(min-width:700px){.ig .bd p{font-size:14px;line-height:1.55}.vs{width:min(980px,calc(100vw - 32px));padding-inline:10px 40px;position:relative;left:50%;transform:translateX(-50%)}.ig .bd{font-size:14px}}
+
+/* ===== approved hero (option C on amber) ===== */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:30px;height:30px;background:#111;color:#fff;border-radius:7px;display:grid;place-items:center;font:600 19px/1 Fraunces,Georgia,serif}
+.wm{font:600 21px/1 Fraunces,Georgia,serif;letter-spacing:-.025em;color:#1C1A17}.wm i{font-style:normal;color:var(--amber)}
+.hero{background:var(--amber)}
+.hero .wrap{padding-block:34px 44px;gap:18px}
+.top{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+.panel{display:grid;place-items:center;padding:14px 0 6px}
+.hero h1{font:800 clamp(44px,10.5vw,80px)/.96 var(--display);letter-spacing:-.045em;color:var(--ink);-webkit-text-stroke:1.4px var(--ink);text-wrap:balance}
+.hero .sub{font:600 18px/1.9 var(--body);color:var(--ink);max-width:36ch}
+.hero .sub span{background:#F5E0C3;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:3px 8px;border-radius:6px}
+.meta{display:inline-flex;gap:8px;align-items:center;font:700 14px var(--body);color:var(--ink);background:#fff;border-radius:999px;padding:9px 15px;white-space:nowrap;justify-self:start;box-shadow:0 8px 16px -8px rgba(60,20,0,.5)}
+.hnote{width:min(282px,100%);padding:34px 24px 22px 40px;transform:rotate(3deg);position:relative;color:#2A2420;
+ background:repeating-linear-gradient(transparent 0 31px,rgba(120,90,60,.22) 31px 32px),linear-gradient(90deg,transparent 28px,rgba(194,65,12,.35) 28px 29.5px,transparent 29.5px),#F5E0C3;
+ background-position:0 22px,0 0,0 0;box-shadow:0 22px 30px -14px rgba(40,15,0,.55),inset 0 -18px 24px -20px rgba(120,80,40,.25);border-radius:2px 2px 4px 18px/2px 2px 4px 10px}
+.hnote:before{content:"";position:absolute;top:-14px;left:50%;width:100px;height:28px;margin-left:-50px;background:rgba(255,255,255,.55);transform:rotate(-6deg);box-shadow:0 2px 4px rgba(0,0,0,.08);clip-path:polygon(3% 0,97% 4%,100% 50%,97% 100%,2% 96%,0 50%)}
+.hnote .t{font:700 33px/1 Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;margin:0 0 6px;color:#2A2420;position:relative;display:inline-block;transform:rotate(-2deg)}
+.hnote .t:after{content:"";position:absolute;left:-4px;right:-10px;bottom:-6px;height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C30 2 60 9 90 4 S115 6 118 3' fill='none' stroke='%23C2410C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+.hnote ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;font:600 26px/32px Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive}
+.hnote li{display:flex;gap:8px;align-items:center}
+.hnote li:nth-child(2){transform:rotate(-1deg) translateX(2px)}.hnote li:nth-child(3){transform:rotate(.8deg)}.hnote li:nth-child(4){transform:rotate(-1.5deg) translateX(4px)}
+.hnote li svg{flex:none}.hnote .more{color:#6B5E53}
+.hnote .sig{display:block;margin-top:8px;font:700 24px/1 Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;color:#C2410C;transform:rotate(-3deg);text-align:right}
+@media(min-width:760px){.hero .wrap{max-width:1040px}.top{grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:28px}.hero h1{font-size:clamp(52px,5.6vw,70px)}}
+/* ===== approved: checklist section on amber ===== */
+.amberband{position:relative;background:var(--amber);box-shadow:0 0 0 100vmax var(--amber);clip-path:inset(0 -100vmax);padding-block:34px;margin-block:10px}
+.amberband h3{color:#fff}.amberband .lead{color:#FFF4EC}
+.amberband .chk{border-color:transparent;box-shadow:0 10px 20px -14px rgba(60,20,0,.6)}
+
+/* email section + write-up back on cream, same as the note */
+.gate{background:linear-gradient(to bottom,var(--amber) 18px,#F5E0C3 18px);padding-bottom:34px}
+.creamband{position:relative;background:#F5E0C3;box-shadow:0 0 0 100vmax #F5E0C3;clip-path:inset(0 -100vmax);padding-block:34px;margin-block:10px}
+/* post 1 and post 2 tops match */
+.ig.win .lab{background:var(--sand);color:var(--muted)}
+
+/* bands sit flush, no pale strips between them */
+main{gap:0;padding-top:0}
+.amberband,.creamband{margin-block:0}
+main .cta{margin-top:34px}
+</style>
+
+
+<div id="page" class="unlocked">
+<header><div class="wrap">
+  <a class="brand" href="https://pressleaf-io.base44.app" aria-label="Pressleaf. home"><span class="logo" aria-hidden="true">P</span><span class="wm">Pressleaf<i>.</i></span></a>
+  <span class="tag">Free checklist</span>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="top">
+    <div style="display:grid;gap:14px">
+      <h1>The 10 Checks Before You Post</h1>
+      <p class="sub"><span>Posts that stop the scroll aren't luck. They share things you can check before you share. Here they are.</span></p>
+      <span class="meta"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Free checklist · 2 minutes per post</span>
+    </div>
+    <div class="panel"><div class="hnote"><p class="t">before you post…</p><ul>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg>a person + their problem</li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg>a story only you could tell</li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg>steps worth saving</li>
+      <li class="more"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A8F86" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>…and 7 more</li></ul><span class="sig">tick yours before you post ↗</span></div></div>
+  </div>
+  <div class="peek"><div class="row"><span class="c">Check 1</span><span class="s"><b>A person and their problem in the first 3 seconds</b>Not &quot;Five benefits of yoga.&quot; A mum who felt guilty for taking one hour to herself.</span></div><div class="row"><span class="c">Check 2</span><span class="s"><b>A specific call out</b>Name one exact person whose wants pull against each other: wants the hour, feels guilty taking it.</span></div><div class="row"><span class="c">Check 3</span><span class="s"><b>A question everyone can answer</b>Something every reader has an answer to, so they reply in their head.</span></div></div>
+  <div class="vs" aria-label="Two posts compared">
+    <article class="ig lose"><div class="lab">Post 1 · Lola wrote it</div><div class="hd"><span class="av"></span><b>lola.yoga.bristol</b></div>
+      <div class="bd"><p>Five benefits of yoga for beginners.</p><p>1. Better flexibility<br>2. More strength<br>3. Less stress<br>4. Better sleep<br>5. Improved posture</p><p>Yoga is for everyone! Our beginners course starts in January. Book your space today. Link in bio. Namaste.</p></div></article>
+    <span class="vsb">VS</span>
+    <article class="ig win"><span class="stk">10/10</span><div class="lab">Post 2 · Pressleaf. wrote it</div><div class="hd"><span class="av"></span><b>lola.yoga.bristol</b></div>
+      <div class="bd"><p>A mum in my January yoga class started crying on her mat because she felt guilty for taking one hour to herself.<span class="tag2">1</span><span class="tag2">4</span> If you're a mum who feels bad about leaving your kids for yourself,<span class="tag2">2</span> here's your six week plan to lose the guilt.<span class="tag2">7</span></p><p>Week 1 is for showing up even when you feel like you should be home doing chores. Week 3 is when you stop checking your phone for messages from home. Week 6 is when your family notices you're calmer and starts protecting your hour for you.<span class="tag2">6</span><span class="tag2">10</span></p><p class="edit">You don't need to be flexible to start. You just need to claim your <s>space</s> <b>hour</b>.<span class="edtag">Lola's one edit</span><span class="tag2">8</span><span class="tag2">9</span></p></div></article>
+  </div>
+</div></div>
+
+
+<main class="wrap">
+  <section class="amberband">
+    <h3>Tick your next post</h3>
+    <p class="lead">Have your draft open. Tick each check it honestly passes.</p>
+    <div class="chks" id="chks"><label class="chk"><input type="checkbox"><b>1. A person and their problem in the first 3 seconds</b><span>Not &quot;Five benefits of yoga.&quot; A mum who felt guilty for taking one hour to herself.</span></label><label class="chk"><input type="checkbox"><b>2. A specific call out</b><span>Name one exact person whose wants pull against each other: wants the hour, feels guilty taking it.</span></label><label class="chk"><input type="checkbox"><b>3. A question everyone can answer</b><span>Something every reader has an answer to, so they reply in their head.</span></label><label class="chk"><input type="checkbox"><b>4. A raw story only you could tell</b><span>One real moment, client or detail nobody else could have written.</span></label><label class="chk"><input type="checkbox"><b>5. One opinion only you&#x27;d say</b><span>A view you hold that others in your field might argue with.</span></label><label class="chk"><input type="checkbox"><b>6. Steps or a template worth saving</b><span>Something they can screenshot and use today.</span></label><label class="chk"><input type="checkbox"><b>7. A reason to stay to the end</b><span>Hold one answer back until the last lines.</span></label><label class="chk"><input type="checkbox"><b>8. A line halfway that pulls them back</b><span>A short turn near the end: &quot;You don&#x27;t need to be flexible to start. You just need to claim your hour.&quot;</span></label><label class="chk"><input type="checkbox"><b>9. An identity to step into</b><span>Who will they become if they do this? Calmer. The one who books early.</span></label><label class="chk"><input type="checkbox"><b>10. The payoff solves the problem you named</b><span>If the hook names guilt, the steps must dissolve the guilt, not describe your classes.</span></label></div>
+    <div class="meter" style="margin-top:16px" aria-live="polite"><span id="verdict">Tick the checks your post passes</span><strong id="cnt">0/10</strong></div>
+  </section>
+
+  <section class="creamband">
+    <h3>Why post 2 passed</h3>
+    <p class="lead">Same teacher, same topic. Here's exactly where each check lands.</p>
+    <div class="why">
+      <div><b>1 · A person and their problem in 3 seconds.</b> "A mum… felt guilty for taking one hour to herself." You know who and what before you've blinked.</div>
+      <div><b>2 · A specific call out.</b> "If you're a mum who feels bad about leaving your kids for yourself." She wants the hour and feels guilty wanting it. That's the pull.</div>
+      <div><b>4 · A raw story.</b> A woman crying on her mat in January. Nobody else could have written that.</div>
+      <div><b>6 · Steps worth saving.</b> Week 1, week 3, week 6. Screenshot material.</div>
+      <div><b>7 · A reason to stay to the end.</b> "Your six week plan to lose the guilt." You read on to reach week 6.</div>
+      <div><b>8 and 9 · A turn and an identity.</b> "You don't need to be flexible to start. You just need to claim your hour." She becomes the woman who takes her hour.</div>
+      <div><b>10 · The payoff solves the problem.</b> The hook is guilt. Every step dissolves it, until her family is protecting the hour for her.</div>
+      <div><b>Post 1?</b> Five benefits any yoga teacher could list. No person, no problem, no story. Nothing to stop the scroll.</div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Want every post checked for you?</h3>
+    <p>Pressleaf. writes from your real stories, in your voice, and scores every piece against posts that have already gone viral, with the one change that lifts it.</p>
+    <a class="btn" href="https://pressleaf-io.base44.app">Try Pressleaf. free: 10 pieces on us</a>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Pressleaf. is a product of B&amp;O Consulting Ltd</span><span>Privacy</span><span>Terms</span></div></footer>
+</div>
+
+<script>
+const boxes=[...document.querySelectorAll('#chks input')],cnt=document.getElementById('cnt'),v=document.getElementById('verdict');
+boxes.forEach(x=>x.addEventListener('change',()=>{const n=boxes.filter(y=>y.checked).length;cnt.textContent=n+'/10';
+const miss=boxes.findIndex(y=>!y.checked)+1;v.textContent=n===0?'Tick the checks your post passes':n<5?'Strangers will likely scroll past. Start with check '+miss+'.':n<8?'Close. Next, add check '+miss+'.':n<10?'Ready to post. Check '+miss+' would make it even stronger.':'Ready to post.';}));
+</script>

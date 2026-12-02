@@ -1,0 +1,192 @@
+<title>The AI Phrases to Cut</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: one narrow phone-first column; sand hero band, white gate card, content cards, amber CTA. Single deliberate light brand look. */
+:root{
+  --bg:#FBF8F4; --sand:#F1E4D6; --card:#FFFFFF; --ink:#1F1A16; --muted:#6E6258;
+  --amber:#C2410C; --amber-soft:#FBE9DF; --line:#E8DDD1; --cut:#9A8F86;
+  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;margin:0}
+.wrap{max-width:620px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.preview-bar{background:#1F1A16;color:#F4EDE6;font-size:13px}
+.preview-bar .wrap{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding-block:10px}
+.toggle{display:flex;gap:4px;background:#3A322C;border-radius:999px;padding:3px}
+.toggle button{font:600 12px var(--body);border:0;border-radius:999px;padding:6px 12px;background:transparent;color:#D9CEC4;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:#F4EDE6;color:#1F1A16}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.mark{width:30px;height:30px;background:#111;color:#fff;border-radius:7px;display:grid;place-items:center;font:800 17px var(--display)}
+.dot{color:var(--amber)}
+.tag{font:600 12px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--amber);background:var(--amber-soft);padding:5px 10px;border-radius:999px}
+.hero{background:var(--sand)}
+.hero .wrap{padding-block:36px 40px;display:grid;gap:14px}
+.eyebrow{font:600 13px var(--body);text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+h1{font:800 clamp(34px,8vw,48px)/1.05 var(--display);letter-spacing:-.025em;margin:0;text-wrap:balance}
+.sub{font-size:18px;color:#4A403A;margin:0;max-width:34ch}
+.peek{display:grid;gap:8px;margin-top:8px}
+.row{display:grid;grid-template-columns:1fr;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.row .c{color:var(--cut);text-decoration:line-through;text-decoration-color:#C9B9AB;font-size:15px}
+.row .s{font-weight:500}
+.row .s b{color:var(--amber);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:2px}
+
+.gate{margin-top:-18px}
+.gate .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 14px 30px -18px rgba(80,50,20,.35);display:grid;gap:14px}
+.gate h2{font:700 22px/1.2 var(--display);margin:0;letter-spacing:-.01em}
+.gate p{margin:0;color:var(--muted);font-size:15px}
+form{display:grid;gap:10px}
+label{font:600 13px var(--body);color:#4A403A}
+input{width:100%;font:16px var(--body);padding:13px 14px;border:1px solid #D9CCBE;border-radius:12px;background:#FFFDFB;color:var(--ink)}
+input:focus{outline:2px solid var(--amber);outline-offset:1px;border-color:transparent}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;font:700 16px var(--display);background:var(--amber);color:#fff;border:0;border-radius:14px;padding:15px 20px;cursor:pointer;text-decoration:none}
+.btn:focus-visible{outline:3px solid #1F1A16;outline-offset:2px}
+.fine{font-size:12.5px;color:var(--muted)}
+.unlocked-note{display:flex;gap:10px;align-items:center;background:#EAF4EC;color:#21573A;border-radius:12px;padding:12px 14px;font-weight:500;font-size:15px}
+main{display:grid;gap:34px;padding-block:34px 10px}
+section h3{font:700 22px/1.2 var(--display);margin:0 0 4px;letter-spacing:-.01em}
+section .lead{margin:0 0 14px;color:var(--muted);font-size:15px}
+.list{display:grid;gap:8px}
+.test{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.test ol{margin:8px 0 10px;padding-left:20px;display:grid;gap:6px}
+.cta{background:var(--amber);color:#fff;border-radius:22px;padding:26px 22px;display:grid;gap:12px}
+.cta h3{color:#fff;font-size:25px}
+.cta p{margin:0;color:#FFE6D8}
+.cta .btn{background:#fff;color:var(--amber);justify-self:start}
+.quiz{display:flex;gap:14px;align-items:center;border:1.5px dashed #D4C2B0;border-radius:18px;padding:16px 18px;color:inherit;text-decoration:none}
+.quiz .q{width:44px;height:44px;flex:none;border-radius:12px;background:var(--sand);display:grid;place-items:center;font:800 20px var(--display);color:var(--amber)}
+.quiz div{min-width:0}
+.quiz strong{display:block;font-family:var(--display)}
+.quiz span{font-size:14px;color:var(--muted)}
+footer .wrap{padding-block:28px 36px;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px}
+.locked main{display:none}
+.unlocked .gate form, .unlocked .gate .pre{display:none}
+.locked .unlocked-note{display:none}
+@media (min-width:560px){.row{grid-template-columns:1fr 1.25fr;align-items:center;gap:16px}}
+@media (prefers-reduced-motion:no-preference){main{animation:rise .5s ease both}@keyframes rise{from{transform:translateY(10px);opacity:.6}to{transform:none;opacity:1}}}
+/* ===== approved hero (option C on amber) ===== */
+header{background:#fff;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:30px;height:30px;background:#111;color:#fff;border-radius:7px;display:grid;place-items:center;font:600 19px/1 Fraunces,Georgia,serif}
+.wm{font:600 21px/1 Fraunces,Georgia,serif;letter-spacing:-.025em;color:#1C1A17}.wm i{font-style:normal;color:var(--amber)}
+.hero{background:var(--amber)}
+.hero .wrap{padding-block:34px 44px;gap:18px}
+.top{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+.panel{display:grid;place-items:center;padding:14px 0 6px}
+.hero h1{font:800 clamp(44px,10.5vw,80px)/.96 var(--display);letter-spacing:-.045em;color:var(--ink);-webkit-text-stroke:1.4px var(--ink);text-wrap:balance}
+.hero .sub{font:600 18px/1.9 var(--body);color:var(--ink);max-width:36ch}
+.hero .sub span{background:#F5E0C3;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:3px 8px;border-radius:6px}
+.meta{display:inline-flex;gap:8px;align-items:center;font:700 14px var(--body);color:var(--ink);background:#fff;border-radius:999px;padding:9px 15px;white-space:nowrap;justify-self:start;box-shadow:0 8px 16px -8px rgba(60,20,0,.5)}
+.hnote{width:min(282px,100%);padding:34px 24px 22px 40px;transform:rotate(3deg);position:relative;color:#2A2420;
+ background:repeating-linear-gradient(transparent 0 31px,rgba(120,90,60,.22) 31px 32px),linear-gradient(90deg,transparent 28px,rgba(194,65,12,.35) 28px 29.5px,transparent 29.5px),#F5E0C3;
+ background-position:0 22px,0 0,0 0;box-shadow:0 22px 30px -14px rgba(40,15,0,.55),inset 0 -18px 24px -20px rgba(120,80,40,.25);border-radius:2px 2px 4px 18px/2px 2px 4px 10px}
+.hnote:before{content:"";position:absolute;top:-14px;left:50%;width:100px;height:28px;margin-left:-50px;background:rgba(255,255,255,.55);transform:rotate(-6deg);box-shadow:0 2px 4px rgba(0,0,0,.08);clip-path:polygon(3% 0,97% 4%,100% 50%,97% 100%,2% 96%,0 50%)}
+.hnote .t{font:700 33px/1 Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;margin:0 0 6px;color:#2A2420;position:relative;display:inline-block;transform:rotate(-2deg)}
+.hnote .t:after{content:"";position:absolute;left:-4px;right:-10px;bottom:-6px;height:9px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C30 2 60 9 90 4 S115 6 118 3' fill='none' stroke='%23C2410C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+.hnote ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;font:600 26px/32px Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive}
+.hnote li{display:flex;gap:8px;align-items:center}
+.hnote li:nth-child(2){transform:rotate(-1deg) translateX(2px)}.hnote li:nth-child(3){transform:rotate(.8deg)}.hnote li:nth-child(4){transform:rotate(-1.5deg) translateX(4px)}
+.hnote li svg{flex:none}.hnote .more{color:#6B5E53}
+.hnote .sig{display:block;margin-top:8px;font:700 24px/1 Caveat,"Segoe Print","Bradley Hand","Comic Sans MS",cursive;color:#C2410C;transform:rotate(-3deg);text-align:right}
+@media(min-width:760px){.hero .wrap{max-width:1040px}.top{grid-template-columns:minmax(0,1.45fr) minmax(0,.75fr);gap:28px}.hero h1{font-size:clamp(52px,5.6vw,70px)}}
+/* ===== approved: checklist section on amber ===== */
+.amberband{position:relative;background:var(--amber);box-shadow:0 0 0 100vmax var(--amber);clip-path:inset(0 -100vmax);padding-block:34px;margin-block:10px}
+.amberband h3{color:#fff}.amberband .lead{color:#FFF4EC}
+.amberband .chk{border-color:transparent;box-shadow:0 10px 20px -14px rgba(60,20,0,.6)}
+
+/* email section + write-up back on cream, same as the note */
+.gate{background:linear-gradient(to bottom,var(--amber) 18px,#F5E0C3 18px);padding-bottom:34px}
+.creamband{position:relative;background:#F5E0C3;box-shadow:0 0 0 100vmax #F5E0C3;clip-path:inset(0 -100vmax);padding-block:34px;margin-block:10px}
+/* post 1 and post 2 tops match */
+
+
+/* bands sit flush, no pale strips between them */
+main{gap:0;padding-top:0}
+.amberband,.creamband{margin-block:0}
+main .cta{margin-top:34px}
+
+.hnote li.x{text-decoration:line-through;text-decoration-color:#C2410C;text-decoration-thickness:2px}
+.creamband .list .row,.amberband .list .row{border-color:transparent;box-shadow:0 10px 20px -14px rgba(60,20,0,.45)}
+
+main>:not(.amberband):not(.creamband){margin-top:28px}
+main>.amberband+.creamband,main>.creamband+.amberband{margin-top:0}
+main{padding-bottom:10px}
+</style>
+
+
+<div id="page" class="unlocked">
+<header><div class="wrap">
+  <a class="brand" href="https://pressleaf-io.base44.app" aria-label="Pressleaf. home"><span class="logo" aria-hidden="true">P</span><span class="wm">Pressleaf<i>.</i></span></a>
+  <span class="tag">Free list</span>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div class="top">
+    <div style="display:grid;gap:14px">
+      <h1>The AI Phrases to Cut</h1>
+      <p class="sub"><span>The lines that make people scroll straight past your post, and what to say instead.</span></p>
+      <span class="meta"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Free · 36 phrases · 3 minute read</span>
+    </div>
+    <div class="panel"><div class="hnote"><p class="t">cut these…</p><ul><li class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>“in today’s fast-paced world”</li><li class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>“let’s dive in”</li><li class="x"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>“I hope this helps!”</li>
+      <li class="more"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A8F86" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>…and 33 more</li></ul><span class="sig">cut yours before you post ↗</span></div></div>
+  </div>
+  <div class="peek">
+    <div class="row"><span class="c">In today's fast-paced world…</span><span class="s"><b>Say instead</b>Start with a real moment: "Last Tuesday a client rang me in tears."</span></div>
+    <div class="row"><span class="c">Let's dive in.</span><span class="s"><b>Say instead</b>Skip it. Just start.</span></div>
+    <div class="row"><span class="c">I hope this helps!</span><span class="s"><b>Say instead</b>Ask one real question: "Which of these do you do?"</span></div>
+  </div>
+</div></div>
+
+
+<main class="wrap">
+  <section class="amberband">
+    <h3>Openers to cut</h3>
+    <p class="lead">Your first line decides if anyone reads the second.</p>
+    <div class="list" data-rows='[["In today&apos;s fast-paced world…","Start with a real moment: \"Last Tuesday a client rang me in tears.\""],["Have you ever wondered…?","Ask the question they actually ask you: \"Why do I always run out of money in March?\""],["Let&apos;s dive in.","Skip it. Just start."],["Here&apos;s the thing:","Say the thing."],["Are you tired of…?","Name the exact moment: \"You open your banking app and your stomach drops.\""],["Did you know that…?","Give the fact as your own discovery: \"I found out the hard way that…\""],["In this post, I&apos;ll share…","Share it. Your reader can see it&apos;s a post."],["As a [job title], I often…","\"Most of my clients come to me after…\""]]'></div>
+  </section>
+  <section class="amberband">
+    <h3>Filler to cut</h3>
+    <p class="lead">These add words but say nothing. Delete them and read the sentence again. It almost always gets stronger.</p>
+    <div class="list" data-rows='[["It&apos;s important to note that…","Just say it. If it matters, they&apos;ll notice."],["When it comes to…","Name the thing: \"Pricing\" not \"When it comes to pricing\"."],["Whether you&apos;re a beginner or a pro…","Pick one person and talk to them."],["At the end of the day…","Say what actually happens at the end of the day."],["Not only… but also…","Two short sentences."],["This is where X comes in.","\"So I tried X.\""],["Navigating the world of…","Say what they&apos;re actually doing: \"Doing your own tax return\"."],["It&apos;s no secret that…","If it&apos;s no secret, they know. Tell them something they don&apos;t."],["Let that sink in.","Trust your line to land on its own."]]'></div>
+  </section>
+  <section class="amberband">
+    <h3>Endings to cut</h3>
+    <p class="lead">A tired ending wastes a good post. Readers have seen these a thousand times.</p>
+    <div class="list" data-rows='[["In conclusion…","End on your strongest line, not a summary."],["I hope this helps!","Ask one real question: \"Which of these do you do?\""],["Drop a 🔥 if you agree!","Ask for something they&apos;d actually say: \"Tell me the phrase you&apos;re sick of.\""],["DM me for more info.","Say what they get: \"DM me BOOKS and I&apos;ll send you my month end checklist.\""],["Follow for more tips!","Tell them what&apos;s coming: \"Next week: the one invoice mistake that costs cafés the most.\""],["What do you think? Let me know in the comments!","Give them a side to pick: \"Monthly or quarterly. Which are you?\""],["Remember, you&apos;ve got this!","Leave out the pep talk. Give them the next step."]]'></div>
+  </section>
+  <section class="amberband">
+    <h3>Words that give it away</h3>
+    <p class="lead">Fine on their own. Stacked together in one post, they shout "AI wrote this".</p>
+    <div class="list" data-rows='[["Unlock / unleash","Get, find, start"],["Elevate","Improve, or say exactly how"],["Game changer","Say what changed: \"It cut my month end from three days to one.\""],["Seamless / seamlessly","Easy, or show it"],["Leverage","Use"],["Journey","Say the real thing: \"the first year of my business\""],["Delve","Look at, dig into"],["Empower","Help"],["Robust","Strong, solid"],["Embark","Start"],["Tapestry, realm, landscape","Leave them out"],["Transformative","Say what it transformed"]]'></div>
+  </section>
+  <section class="test">
+    <h3>The 10 second test</h3>
+    <ol>
+      <li>Could anyone in your industry have written your first line word for word?</li>
+      <li>Is there a real person, moment or number in it?</li>
+      <li>Would you say it to a client across the table?</li>
+    </ol>
+    <span class="fine">Yes to the first, or no to the others: rewrite your first line before anything else.</span>
+  </section>
+  <section class="cta">
+    <h3>Want posts that never sound like this list?</h3>
+    <p>Pressleaf. writes from your real stories, in your voice. It scores every post, shows you the one change that lifts it, then plans your month.</p>
+    <a class="btn" href="https://pressleaf-io.base44.app">Try Pressleaf. free: 10 pieces on us</a>
+  </section>
+  <a class="quiz" href="#quiz" aria-label="Take the content quiz">
+    <span class="q">?</span>
+    <div><strong>Not sure what your posts are missing?</strong><span>Take the 60 second content quiz. (Coming soon)</span></div>
+  </a>
+</main>
+
+<footer><div class="wrap"><span>Pressleaf. is a product of B&amp;O Consulting Ltd</span><span>Privacy</span><span>Terms</span></div></footer>
+</div>
+
+<script>
+document.querySelectorAll('[data-rows]').forEach(el=>{JSON.parse(el.dataset.rows).forEach(([c,s])=>{const r=document.createElement('div');r.className='row';const x=document.createElement('span');x.className='c';x.textContent=c;const y=document.createElement('span');y.className='s';y.innerHTML='<b>Say instead</b>';y.append(s);r.append(x,y);el.append(r);});});
+</script>
+
